@@ -1,0 +1,3 @@
+input=tests/inputs/synthetic-violation.csv
+exit_code=1
+ERROR: constraint violation on line 2; run src/clean.py first

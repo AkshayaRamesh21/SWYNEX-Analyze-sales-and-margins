@@ -1,0 +1,2 @@
+expected: Monthly and category totals equal net_sales=699180.00 and gross_profit=244662.88
+observed: By_Month net_sales=699180.00; By_Month gross_profit=244662.88; By_Category net_sales=699180.00; By_Category gross_profit=244662.88

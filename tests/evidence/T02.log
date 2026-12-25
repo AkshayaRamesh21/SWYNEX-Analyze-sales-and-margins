@@ -1,0 +1,3 @@
+input=tests/inputs/synthetic-empty.csv
+exit_code=1
+ERROR: input is empty or missing columns
